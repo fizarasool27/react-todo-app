@@ -30,7 +30,7 @@ function App() {
 
   return (
     <div style={{padding: "40px", maxWidth: "400px"}}>
-      <h2>To Do App</h2>
+      <h2>My To Do App</h2>
         <input
           value={input}
           onChange={(e) => setInput(e.target.value)}
